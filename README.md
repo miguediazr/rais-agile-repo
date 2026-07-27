@@ -27,6 +27,14 @@ rais-agile-repo/
 │       │                                        assignments, announcements)
 │       ├── retrospective_survey_responses.csv # 17-item end-of-course perception survey (n=8)
 │       └── grades_anonymized.csv              # final grades (0-20 scale), aggregate only
+├── notebooks/              # Google Colab notebooks (.ipynb) produced by each company for
+│                              Sprints 2-7 (Sprint 1 involved no code, only conceptual
+│                              design/sketching — see paper Table 1). Screened for personal
+│                              names/emails in both cell content and notebook metadata;
+│                              none found. Filenames follow the pattern
+│                              "<OrdinalSprintName>_Iteracion_grupo_<1|2>.ipynb"; two
+│                              filenames were normalized from the original export (a
+│                              mojibake-encoded accent and a typo) for consistency.
 ├── scripts/
 │   ├── 01_cronbach_alpha.py     # reproduces Table 3 reliability statistics
 │   ├── 02_task_completion.py    # reproduces Table 4 (on-time vs. late delivery)
