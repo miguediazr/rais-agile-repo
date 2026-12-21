@@ -9,10 +9,6 @@ quantitative results reported in the paper: the perception-questionnaire reliabi
 statistics (Table 3, Cronbach's alpha), the task-completion/on-time-delivery statistics
 (Table 4), and the sprint-timeline analysis (Section 4.2 / Section 5.3).
 
-> **Status: private repository.** This repository will be made public once written
-> student consent for the use and publication of course-derived data has been obtained
-> from all participants (see [Data and privacy](#data-and-privacy) below).
-
 ## Repository structure
 
 ```
