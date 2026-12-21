@@ -1,7 +1,6 @@
 # RAIS-Agile: Data and Analysis Code
 
-Replication package for the paper *"Integrating the Scrum Agile Framework into RAIS: A
-Product-Based Learning Strategy for Engineering Education. A Robotics Course Case Study"*
+Replication package for the paper *"RAIS-Scrum: Integrating the Scrum Agile Framework into a Product-Based Learning Strategy for Engineering Education. A Robotics Course Case Study"*
 (Díaz-Rodríguez, Becerra, & Araujo-Gómez).
 
 This repository contains the anonymized data and analysis scripts needed to reproduce the
