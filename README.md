@@ -15,6 +15,11 @@ rais-agile-repo/
 ├── data/
 │   ├── raw/              # (empty placeholder — original, non-anonymized exports are
 │   │                        NOT stored in this repository; see note below)
+├── ethic/                #CDCHTA ethical principles
+│   ├── Aval_CDCHT_anonimizado.pdf   (letter from CDCHTA evaluating the ethical principles behind the study)
+├── forms/                #forms filled by students
+│   ├── Coevaluacion_iteraciones_anonimizado.pdf (Google Form survey for coevaluation)
+│   ├──Consentimiento_formulario_anonimizado.pdf (Google Form survey for informed consent)
 │   └── anonymized/       # anonymized data used by the analysis scripts
 │       ├── group1_trello_anonymized.json      # Company 1 (ALIA-II) Trello board export
 │       ├── group2_trello_anonymized.json      # Company 2 (Brocox) Trello board export
