@@ -27,6 +27,7 @@ rais-agile-repo/
 │       │                                        assignments, announcements)
 │       ├── retrospective_survey_responses.csv # 17-item end-of-course perception survey (n=8)
 │       └── grades_anonymized.csv              # final grades (0-20 scale), aggregate only
+│       ├── qualitative_coding_independent_researcher.xlsx          # qualitative coding used to produce Table 8 
 ├── notebooks/              # Google Colab notebooks (.ipynb) produced by each company for
 │                              Sprints 2-7 (Sprint 1 involved no code, only conceptual
 │                              design/sketching — see paper Table 1). Screened for personal
