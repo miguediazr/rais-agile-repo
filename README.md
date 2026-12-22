@@ -13,14 +13,7 @@ statistics (Table 3, Cronbach's alpha), the task-completion/on-time-delivery sta
 ```
 rais-agile-repo/
 ├── data/
-│   ├── raw/              # (empty placeholder — original, non-anonymized exports are
-│   │                        NOT stored in this repository; see note below)
-├── ethic/                #CDCHTA ethical principles
-│   ├── Aval_CDCHT_anonimizado.pdf   (letter from CDCHTA evaluating the ethical principles behind the study)
-├── forms/                #forms filled by students
-│   ├── Coevaluacion_iteraciones_anonimizado.pdf (Google Form survey for coevaluation)
-│   ├──Consentimiento_formulario_anonimizado.pdf (Google Form survey for informed consent)
-│   └── anonymized/       # anonymized data used by the analysis scripts
+└── anonymized/       # anonymized data used by the analysis scripts
 │       ├── group1_trello_anonymized.json      # Company 1 (ALIA-II) Trello board export
 │       ├── group2_trello_anonymized.json      # Company 2 (Brocox) Trello board export
 │       ├── classroom_anonymized.json          # Google Classroom export (course structure,
@@ -28,7 +21,12 @@ rais-agile-repo/
 │       ├── retrospective_survey_responses.csv # 17-item end-of-course perception survey (n=8)
 │       └── grades_anonymized.csv              # final grades (0-20 scale), aggregate only
 │       ├── qualitative_coding_independent_researcher.xlsx          # qualitative coding used to produce Table 8 
-├── notebooks/              # Google Colab notebooks (.ipynb) produced by each company for
+├── ethic/                #CDCHTA ethical principles
+│   ├── Aval_CDCHT_anonimizado.pdf   (letter from CDCHTA evaluating the ethical principles behind the study)
+├── forms/                #forms filled by students
+│   ├── Coevaluacion_iteraciones_anonimizado.pdf (Google Form survey for coevaluation)
+│   ├──Consentimiento_formulario_anonimizado.pdf (Google Form survey for informed consent)
+ ├── notebooks/              # Google Colab notebooks (.ipynb) produced by each company for
 │                              Sprints 2-7 (Sprint 1 involved no code, only conceptual
 │                              design/sketching — see paper Table 1). Screened for personal
 │                              names/emails in both cell content and notebook metadata;
@@ -40,7 +38,6 @@ rais-agile-repo/
 │   ├── 01_cronbach_alpha.py     # reproduces Table 3 reliability statistics
 │   ├── 02_task_completion.py    # reproduces Table 4 (on-time vs. late delivery)
 │   └── 03_sprint_timeline.py    # reproduces the planned-vs-actual sprint timeline
-├── figures/               # (empty placeholder for regenerated figures)
 ├── requirements.txt
 └── README.md
 ```
